@@ -23,10 +23,10 @@ Default to `merge`: the builder merges after independent receipt and the pre-mer
 
 **Delivery path:** dedicated-branch
 **Publish boundary:** merge
-**Required validation:** the commands and workflows under `## Testing instructions` in `AGENTS.md`
+**Required validation:** the relevant commands and workflows under `## Testing instructions` in `AGENTS.md`, scoped by `## Testing policy`
 **Reason:** TowerGlance includes network-protocol handling, state models, dependencies, and a public interface, so ordinary product work does not meet the low-risk direct-main criteria.
 
-None.
+Changes follow `## Code style` in `AGENTS.md`.
 
 ## Gitleaks before a push
 
